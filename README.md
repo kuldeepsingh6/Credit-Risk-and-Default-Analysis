@@ -11,12 +11,9 @@ A machine learning web app that predicts whether a loan applicant is a **good or
 Uses the **German Credit Dataset** to train classification models that predict loan default risk. The best-performing model (Random Forest) is deployed as an interactive Streamlit app.
 
 ## 🧠 Models Trained
-
-| Model | 
-|---|---|
-| Decision Tree | 
-| XGBoost | 
-| **Random Forest** | 
+1.Decision Tree
+2.XGBoost  
+3.**Random Forest** 
 
 ## 🔍 Features Used
 
