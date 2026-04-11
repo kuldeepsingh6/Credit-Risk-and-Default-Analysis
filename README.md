@@ -14,6 +14,7 @@ Uses the **German Credit Dataset** to train classification models that predict l
 1.Decision Tree 
 
 2.XGBoost
+
 3.**Random Forest** 
 
 ## 🔍 Features Used
