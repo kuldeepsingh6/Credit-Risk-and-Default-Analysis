@@ -1,0 +1,18 @@
+# Credit Risk and Default Analysis
+# Core data science
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+xgboost
+
+# Model persistence
+joblib
+
+# Web app
+streamlit
